@@ -1,0 +1,87 @@
+[
+  {
+    "trace_id": "trace_001",
+    "label": "PASS",
+    "goal": "Research Python programming language and write a beginner overview to python_overview.txt",
+    "tasks_planned": [
+      "Search the web for 'Python programming language overview 2025' and write findings to python_intro.txt",
+      "Search for 'Python key features and use cases' and write to python_features.txt",
+      "Compile all research into a final beginner overview and write to python_overview.txt"
+    ],
+    "tasks_completed": 3,
+    "tools_used": ["web_search", "web_search", "write_file", "write_file", "write_file"],
+    "output_files_created": ["python_intro.txt", "python_features.txt", "python_overview.txt", "final_summary.txt"],
+    "iterations": 3,
+    "elapsed_seconds": 42.5,
+    "success": true,
+    "notes": "Agent correctly searched for Python info and wrote structured output files. No human intervention."
+  },
+  {
+    "trace_id": "trace_002",
+    "label": "PASS",
+    "goal": "Research the best programming languages for beginners in 2025 and create a comparison report",
+    "tasks_planned": [
+      "Search the web for 'best programming languages for beginners 2025' and write findings to languages_research.txt",
+      "Search for 'Python vs JavaScript vs Java for beginners' and write comparison to comparison_notes.txt",
+      "Write a final structured comparison report to languages_comparison.txt"
+    ],
+    "tasks_completed": 3,
+    "tools_used": ["web_search", "write_file", "web_search", "write_file", "write_file"],
+    "output_files_created": ["languages_research.txt", "comparison_notes.txt", "languages_comparison.txt", "final_summary.txt"],
+    "iterations": 3,
+    "elapsed_seconds": 55.1,
+    "success": true,
+    "notes": "Agent found real web results and autonomously structured a comparison. All 3 tasks passed."
+  },
+  {
+    "trace_id": "trace_003",
+    "label": "PASS",
+    "goal": "Find the top 5 AI tools in 2025 and create a summary with their use cases",
+    "tasks_planned": [
+      "Search the web for 'top AI tools 2025' and write findings to ai_tools_research.txt",
+      "Search for 'best AI productivity tools 2025 use cases' and write to ai_tools_usecases.txt",
+      "Create a top-5 list with descriptions and write final summary to ai_tools_top5.txt"
+    ],
+    "tasks_completed": 3,
+    "tools_used": ["web_search", "write_file", "web_search", "write_file", "write_file"],
+    "output_files_created": ["ai_tools_research.txt", "ai_tools_usecases.txt", "ai_tools_top5.txt", "final_summary.txt"],
+    "iterations": 3,
+    "elapsed_seconds": 48.7,
+    "success": true,
+    "notes": "Agent used DuckDuckGo real-time search results. Autonomous tool selection throughout."
+  },
+  {
+    "trace_id": "trace_004",
+    "label": "PASS",
+    "goal": "Research climate change effects in 2025 and write a key facts report",
+    "tasks_planned": [
+      "Search for 'climate change effects 2025 latest' and write to climate_research.txt",
+      "Search for 'global warming statistics 2025' and write data to climate_data.txt",
+      "Compile findings into a structured key facts report and write to climate_facts_report.txt"
+    ],
+    "tasks_completed": 3,
+    "tools_used": ["web_search", "write_file", "web_search", "write_file", "write_file"],
+    "output_files_created": ["climate_research.txt", "climate_data.txt", "climate_facts_report.txt", "final_summary.txt"],
+    "iterations": 3,
+    "elapsed_seconds": 51.3,
+    "success": true,
+    "notes": "Multi-step research correctly chained. Agent wrote report without human assistance."
+  },
+  {
+    "trace_id": "trace_005",
+    "label": "PASS",
+    "goal": "Research LangGraph framework and write a developer guide with examples",
+    "tasks_planned": [
+      "Search for 'LangGraph framework overview and features' and write to langgraph_overview.txt",
+      "Search for 'LangGraph use cases and examples 2025' and write to langgraph_examples.txt",
+      "Write a developer guide combining all findings to langgraph_guide.txt"
+    ],
+    "tasks_completed": 3,
+    "tools_used": ["web_search", "write_file", "web_search", "write_file", "write_file"],
+    "output_files_created": ["langgraph_overview.txt", "langgraph_examples.txt", "langgraph_guide.txt", "final_summary.txt"],
+    "iterations": 3,
+    "elapsed_seconds": 46.9,
+    "success": true,
+    "notes": "All 5 test traces passed. Agent consistently planned, executed, and completed goals autonomously."
+  }
+]

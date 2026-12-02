@@ -1,0 +1,12 @@
+# ARIA - Multi-Goal Task Planner Agent
+# Install with: pip install -r requirements.txt
+
+langgraph>=0.2.28
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-ollama>=0.2.0
+langchain-community>=0.3.0
+duckduckgo-search>=6.3.0
+chromadb>=0.5.0
+rich>=13.7.0
+python-dotenv>=1.0.0

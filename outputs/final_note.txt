@@ -1,0 +1,1 @@
+AI agents are software programs designed to perform specific tasks, often with the ability to learn and improve over time. They can be used for a variety of applications, including data analysis, decision-making, and automation. AI agents can be trained using machine learning algorithms and can be integrated with other systems to achieve complex tasks.
